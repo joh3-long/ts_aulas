@@ -1,0 +1,35 @@
+2026-12-14 19:37:56 | GET / | entrada=- | status=200 | PAGINA
+2026-12-14 19:37:56 | GET /favicon.ico | entrada=- | status=404 | ROTA NAO EXISTE
+2026-12-14 20:14:43 | GET /api/versao | entrada=- | status=200 | VERSAO 1.1
+2026-12-14 21:02:16 | GET /api/produtos | entrada=- | status=200 | PRODUTOS LISTADOS
+2026-12-14 21:03:50 | POST /api/compras/simular | entrada={"saldo": 10, "item": "suco"} | status=200 | COMPRA APROVADA
+2026-12-14 21:09:44 | POST /api/compras/simular | entrada={"saldo": 5, "item": "suco"} | status=200 | COMPRA APROVADA
+2026-12-14 21:11:31 | POST /api/compras/simular | entrada={"saldo": 10, "item": "suco"} | status=200 | COMPRA APROVADA
+2026-12-14 21:13:04 | POST /api/compras/simular | entrada={"saldo": 3, "item": "suco"} | status=422 | SALDO INSUFICIENTE
+2026-12-14 21:21:56 | POST /api/compras/simular | entrada={"saldo": 3, "item": "suco"} | status=422 | SALDO INSUFICIENTE
+2026-12-14 21:22:30 | POST /api/compras/simular | entrada={"saldo": 3, "item": "suco"} | status=422 | SALDO INSUFICIENTE
+2026-12-14 21:23:10 | POST /api/compras/simular | entrada={"saldo": 3, "item": "suco"} | status=422 | SALDO INSUFICIENTE
+2026-12-14 21:23:31 | POST /api/compras/simular | entrada={"saldo": 3, "item": "suco"} | status=422 | SALDO INSUFICIENTE
+2026-12-14 21:23:56 | POST /api/compras/simular | entrada={"saldo": 3, "item": "suco"} | status=422 | SALDO INSUFICIENTE
+2026-12-15 19:29:51 | GET / | entrada=- | status=200 | PAGINA
+2026-12-15 19:29:51 | GET /favicon.ico | entrada=- | status=404 | ROTA NAO EXISTE
+2026-12-15 19:34:42 | POST /api/compras/simular | entrada={"saldo": 10, "item": "suco"} | status=200 | COMPRA APROVADA
+2026-12-15 19:35:05 | POST /api/recargas/simular | entrada={"saldo": 10, "valor": 50} | status=200 | RECARGA APROVADA
+2026-12-15 19:38:07 | POST /api/recargas/simular | entrada={"saldo": 10, "valor": 100} | status=422 | VALOR INVALIDO
+2026-12-15 19:38:39 | POST /api/recargas/simular | entrada={"saldo": 10, "valor": 100} | status=422 | VALOR INVALIDO
+2026-12-15 19:42:01 | POST /api/recargas/simular | entrada={"saldo": 10, "valor": 100} | status=422 | VALOR INVALIDO
+2026-12-15 19:46:40 | POST /api/recargas/simular | entrada={"saldo": 10, "valor": 100} | status=422 | VALOR INVALIDO
+2026-12-15 19:49:21 | POST /api/recargas/simular | entrada={"saldo": 10, "valor": 4.99} | status=422 | VALOR INVALIDO
+2026-12-15 19:49:53 | POST /api/recargas/simular | entrada={"saldo": 10, "valor": 4.99} | status=422 | VALOR INVALIDO
+2026-12-15 19:58:53 | GET / | entrada=- | status=200 | PAGINA
+2026-12-15 19:58:53 | GET /favicon.ico | entrada=- | status=404 | ROTA NAO EXISTE
+2026-12-15 19:59:05 | POST /api/compras/simular | entrada={"saldo": 10, "item": "suco"} | status=200 | COMPRA APROVADA
+2026-12-15 20:10:37 | GET / | entrada=- | status=200 | PAGINA
+2026-12-15 20:10:37 | GET /favicon.ico | entrada=- | status=404 | ROTA NAO EXISTE
+2026-12-15 20:10:49 | POST /api/compras/simular | entrada={"saldo": 6, "item": "salgado"} | status=422 | SALDO INSUFICIENTE
+2026-12-15 20:14:32 | GET / | entrada=- | status=200 | PAGINA
+2026-12-15 20:14:32 | GET /favicon.ico | entrada=- | status=404 | ROTA NAO EXISTE
+2026-12-15 20:14:45 | POST /api/compras/simular | entrada={"saldo": 6, "item": "salgado"} | status=422 | SALDO INSUFICIENTE
+2026-12-15 20:15:51 | GET / | entrada=- | status=200 | PAGINA
+2026-12-15 20:15:51 | GET /favicon.ico | entrada=- | status=404 | ROTA NAO EXISTE
+2026-12-15 20:16:04 | POST /api/compras/simular | entrada={"saldo": 6.5, "item": "salgado"} | status=200 | COMPRA APROVADA
